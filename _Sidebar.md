@@ -31,7 +31,9 @@
    - [Video](https://github.com/thinkific/fundamentals/wiki/Video)
 5. Snippets
    - [Affiliate Dashboard Menu](https://github.com/thinkific/fundamentals/wiki/Affiliate-Dashboard-Menu)
+   - [Form Errors](https://github.com/thinkific/fundamentals/wiki/Form-Errors)
    - Site Wide Footer Scripts
    - Theme Wide CSS
    - Theme Wide Footer Scripts
 6. Styles
+   - [Affiliate](https://github.com/thinkific/fundamentals/wiki/_page_affiliate)

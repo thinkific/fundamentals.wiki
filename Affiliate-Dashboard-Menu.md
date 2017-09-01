@@ -1,13 +1,5 @@
 ## Description
 
-## Snippets
-The following is a list of snippet imports found in the template:
-
-+ [Affiliate (Index)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Index))
-+ [Affiliate (Links)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Links))
-+ [Affiliate (Reports)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Reports))
-+ [Affiliate (Settings)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Settings))
-
 ## Template Markup
 
 ```html

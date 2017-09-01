@@ -36,6 +36,9 @@ The structured index of the wiki can also be found in the sidebar.
   - [Video](https://github.com/thinkific/fundamentals/wiki/Video)
 + Snippets
   - [Affiliate Dashboard Menu](https://github.com/thinkific/fundamentals/wiki/Affiliate-Dashboard-Menu)
+  - [Form Errors](https://github.com/thinkific/fundamentals/wiki/Form-Errors)
   - Site Wide Footer Scripts
   - Theme Wide CSS
   - Theme Wide Footer Scripts
++ Styles
+   - [Affiliate](https://github.com/thinkific/fundamentals/wiki/_page_affiliate)

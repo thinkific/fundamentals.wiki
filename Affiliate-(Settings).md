@@ -4,6 +4,7 @@
 The following is a list of snippet imports found in the template:
 
 + [Affiliate Dashboard Menu](https://github.com/thinkific/fundamentals/wiki/Affiliate-Dashboard-Menu)
++ [Form Errors](https://github.com/thinkific/fundamentals/wiki/Form-Errors)
 
 ## Template Markup
 
