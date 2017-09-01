@@ -27,4 +27,4 @@ The following is a list of snippet imports found in the template:
 
 ## Style
 
-+ [_page_affiliate](https://www.github.com/thinkific/fundamentals/wiki/page_affiliate)
++ [page_affiliate.scss](https://github.com/thinkific/fundamentals/wiki/page_affiliate.scss)

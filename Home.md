@@ -41,4 +41,4 @@ The structured index of the wiki can also be found in the sidebar.
   - Theme Wide CSS
   - Theme Wide Footer Scripts
 + Styles
-   - [Affiliate](https://github.com/thinkific/fundamentals/wiki/_page_affiliate)
+   - [page_affiliate.scss](https://github.com/thinkific/fundamentals/wiki/page_affiliate.scss)

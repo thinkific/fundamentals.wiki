@@ -36,4 +36,4 @@
    - Theme Wide CSS
    - Theme Wide Footer Scripts
 6. Styles
-   - [Affiliate](https://github.com/thinkific/fundamentals/wiki/_page_affiliate)
+   - [page_affiliate.scss](https://github.com/thinkific/fundamentals/wiki/page_affiliate.scss)
