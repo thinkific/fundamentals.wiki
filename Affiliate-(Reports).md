@@ -8,45 +8,33 @@ The following is a list of snippet imports found in the template:
 ## Template Markup
 
 ```html
-{% comment %}
-  This is the Affiliate Reports page.
-  This is where affiliate users can view how much commission they are owed.
-{% endcomment %}
-
 <div class="affiliate">
   <div class="container">
     <div class="row">
-
-      <div class="page__menu hidden-print">
+      <aside class="page__menu hidden-print">
         {% include 'affiliate_dashboard_menu' %}
-      </div>
-
-      <div class="page__content">
-        <h2>Financial Reports</h2>
-
-        <div class="affiliate__commissions-overview">
-          <div class="affiliate__commissions-owed">
-            <h3>{{ 'liquid.views.affiliate_reports_page.label_total_commissions_owed' | translate }}</h3>
+      </aside>
+      <main class="page__content" id="main-content" role="main">
+        <h1>{{ 'liquid.views.affiliate_links_page.header_financial_reports' | translate }}</h1>
+        <article class="affiliate__commissions-overview">
+          <section class="affiliate__commissions-owed">
+            <h2>{{ 'liquid.views.affiliate_reports_page.label_total_commissions_owed' | translate }}</h2>
             <p>{{ page.total_commission_owed_in_dollars }}</p>
-          </div>
-
-          <div class="affiliate__commissions-paid">
-            <h3>{{ 'liquid.views.affiliate_reports_page.label_total_commissions_paid' | translate }}</h3>
+          </section>
+          <section class="affiliate__commissions-paid">
+            <h2>{{ 'liquid.views.affiliate_reports_page.label_total_commissions_paid' | translate }}</h2>
             <p>{{ page.total_commission_paid_in_dollars }}</p>
-          </div>
-        </div>
-
-        <h3>
-          {{ 'liquid.views.affiliate_reports_page.header_commissions' | translate }}
-        </h3>
+          </section>
+        </article>
+        <h3>{{ 'liquid.views.affiliate_reports_page.header_commissions' | translate }}</h3>
         {% if page.has_commissions %}
           <table class="affiliate__commissions">
             <thead>
               <tr>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_product' | translate }} </th>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }} </th>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_sale' | translate }} </th>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_commission' | translate }} </th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_product' | translate }}</th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }}</th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_sale' | translate }}</th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_commission' | translate }}</th>
               </tr>
             </thead>
             <tbody>
@@ -57,9 +45,7 @@ The following is a list of snippet imports found in the template:
                   <td>{{ commission.sale_total }}</td>
                   <td>
                     {% if commission.sale_was_refunded %}
-                      <span class="affiliate-commission--refunded">
-                        {{ commission.amount_without_refunds }}
-                      </span>
+                      <span class="affiliate-commission--refunded">{{ commission.amount_without_refunds }}</span>
                     {% endif %}
                     <span>{{ commission.amount_with_any_refunds }}</span>
                   </td>
@@ -68,18 +54,15 @@ The following is a list of snippet imports found in the template:
             </tbody>
           </table>
         {% else %}
-          {{ 'liquid.views.affiliate_reports_page.message_no_commissions' | translate }}
+          <p>{{ 'liquid.views.affiliate_reports_page.message_no_commissions' | translate }}</p>
         {% endif %}
-
-        <h3>
-          {{ 'liquid.views.affiliate_reports_page.header_payouts' | translate }}
-        </h3>
+        <h3>{{ 'liquid.views.affiliate_reports_page.header_payouts' | translate }}</h3>
         {% if page.has_payouts %}
           <table class="affiliate__payouts">
             <thead>
               <tr>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }} </th>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_amount' | translate }} </th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }}</th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_amount' | translate }}</th>
               </tr>
             </thead>
             <tbody>
@@ -92,18 +75,15 @@ The following is a list of snippet imports found in the template:
             </tbody>
           </table>
         {% else %}
-          {{ 'liquid.views.affiliate_reports_page.message_no_payouts' | translate }}
+          <p>{{ 'liquid.views.affiliate_reports_page.message_no_payouts' | translate }}</p>
         {% endif %}
-
-        <h3>
-          {{ 'liquid.views.affiliate_reports_page.header_visitors' | translate }}
-        </h3>
+        <h3>{{ 'liquid.views.affiliate_reports_page.header_visitors' | translate }}</h3>
         {% if page.has_visitors %}
           <table class="affiliate__visitors">
             <thead>
               <tr>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }} </th>
-                <th>{{ 'liquid.views.affiliate_reports_page.table_header_total' | translate }} </th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_date' | translate }}</th>
+                <th>{{ 'liquid.views.affiliate_reports_page.table_header_total' | translate }}</th>
               </tr>
             </thead>
             <tbody>
@@ -116,10 +96,9 @@ The following is a list of snippet imports found in the template:
             </tbody>
           </table>
         {% else %}
-          {{ 'liquid.views.affiliate_reports_page.message_no_visitors' | translate }}
+          <p>{{ 'liquid.views.affiliate_reports_page.message_no_visitors' | translate }}</p>
         {% endif %}
-      </div>
-
+      </main>
     </div>
   </div>
 </div>
@@ -127,4 +106,4 @@ The following is a list of snippet imports found in the template:
 
 ## Style
 
-[_page_affiliate.scss]()
++ [_page_affiliate](https://www.github.com/thinkific/fundamentals/wiki/page_affiliate)

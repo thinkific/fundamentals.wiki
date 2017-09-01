@@ -1,7 +1,7 @@
 ## Description
 
-## Found On
-The following is a list of templates the snippet can be found on:
+## Snippets
+The following is a list of snippet imports found in the template:
 
 + [Affiliate (Index)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Index))
 + [Affiliate (Links)](https://github.com/thinkific/fundamentals/wiki/Affiliate-(Links))
@@ -11,10 +11,6 @@ The following is a list of templates the snippet can be found on:
 ## Template Markup
 
 ```html
-{% comment %}
-  This is the menu that appears on the Affiliate Dashboard.
-{% endcomment %}
-
 <ul>
   <li>
     <a href="{{ site.affiliate_root_url }}" class="{% if page.page_identifier == 'affiliate_index_page' %}active{% endif %}">
@@ -37,7 +33,6 @@ The following is a list of templates the snippet can be found on:
     </a>
   </li>
 </ul>
-
 ```
 
 ## Drops

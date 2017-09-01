@@ -8,54 +8,39 @@ The following is a list of snippet imports found in the template:
 ## Template Markup
 
 ```html
-{% comment %}
-  This is the Affiliate Settings page.
-  This is where affiliate users can edit their affiliate settings.
-{% endcomment %}
-
 <div class="affiliate">
   <div class="container">
     <div class="row">
-
-      <div class="page__menu hidden-print">
+      <aside class="page__menu hidden-print">
         {% include 'affiliate_dashboard_menu' %}
-      </div>
-
-      <div class="page__content">
-        <h2>{{ 'liquid.views.affiliate_settings_page.header_affiliate_information' | translate }}</h2>
-
+      </aside>
+      <main class="page__content" id="main-content" role="main">
+        <h1>{{ 'liquid.views.affiliate_settings_page.header_affiliate_information' | translate }}</h1>
         {% form 'affiliate_settings' %}
-          {% if errors.size > 0 %}
-            {% include 'form_errors' %}
-          {% endif %}
-
+        {% if errors.size > 0 %}
+          {% include 'form_errors' %}
+        {% endif %}
+        <div class="form__group">
           {% assign field = fields.affiliate_code %}
-
-          <div class="form__group">
-            <label class="form__label" for="{{ field.name }}">{{ field.label }}</label>
-            <input class="form__control" type="text" name="{{ field.name }}" value="{{ field.value }}" disabled />
-          </div>
-
+          <label for="{{ field.name }}" class="form__label">{{ field.label }}
+            <input type="text" name="{{ field.name }}" value="{{ field.value }}" readonly class="form__control" />
+          </label>
           {% assign field = fields.affiliate_commission %}
-
-          <div class="form__group">
-            <label class="form__label" for="{{ field.name }}">{{ field.label }}</label>
-            <input class="form__control" type="text" value="{{ field.value }}" disabled />
-          </div>
-
+          <label for="{{ field.name }}" class="form__label">{{ field.label }}
+            <input type="text" value="{{ field.value }}" readonly class="form__control" />
+          </label>
+        </div>
+        <div class="form__group">
           {% assign field = fields.affiliate_payout_email %}
-
-          <div class="form__group">
-            <label class="form__label" for="{{ field.name }}">{{ field.label }}</label>
-            <input class="form__control" type="email" name="{{ field.name }}" value="{{ field.value }}" />
-          </div>
-
-          <div class="form__button-group">
-            <input class="button button-primary" type="submit" value="{{ fields.submit.label }}" />
-          </div>
-
+          <label for="{{ field.name }}" class="form__label">{{ field.label }}
+            <input type="email" name="{{ field.name }}" value="{{ field.value }}" class="form__control" />
+          </label>
+        </div>
+        <div class="form__button-group">
+          <input type="submit" value="{{ fields.submit.label }}" class="button button-primary" />
+        </div>
         {% endform %}
-      </div>
+      </main>
     </div>
   </div>
 </div>
@@ -63,4 +48,4 @@ The following is a list of snippet imports found in the template:
 
 ## Style
 
-[_page_affiliate.scss]()
++ [_page_affiliate](https://www.github.com/thinkific/fundamentals/wiki/page_affiliate)

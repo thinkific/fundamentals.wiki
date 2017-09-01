@@ -8,28 +8,18 @@ The following is a list of snippet imports found in the template:
 ## Template Markup
 
 ```html
-{% comment %}
-  This is the Affiliate Links page.
-  This is where affiliate users can view their affiliate links.
-{% endcomment %}
-
 <div class="affiliate">
   <div class="container">
     <div class="row">
-
-      <div class="page__menu hidden-print">
+      <aside class="page__menu hidden-print">
         {% include 'affiliate_dashboard_menu' %}
-      </div>
-
-      <div class="page__content">
-        <h2>{{ 'liquid.views.affiliate_links_page.header_affiliate_links' | translate }}</h2>
-
-        <div class="affiliate__links">
-          <h3>{{ 'liquid.views.affiliate_links_page.header_homepage_link' | translate }}</h3>
-          <p>
-            {{ page.homepage_link }}
-          </p>
-          <h3>{{ 'liquid.views.affiliate_links_page.header_product_links' | translate }}</h3>
+      </aside>
+      <main class="page__content" id="main-content" role="main">
+        <h1>{{ 'liquid.views.affiliate_links_page.header_affiliate_links' | translate }}</h1>
+        <section class="affiliate__links">
+          <h2>{{ 'liquid.views.affiliate_links_page.header_homepage_link' | translate }}</h2>
+          <p class="affiliate__links-homepage">{{ page.homepage_link }}</p>
+          <h2>{{ 'liquid.views.affiliate_links_page.header_product_links' | translate }}</h3>
           {% if page.has_affiliate_links %}
             <table class="affiliate__links">
               <thead>
@@ -50,15 +40,13 @@ The following is a list of snippet imports found in the template:
           {% else %}
             {{ 'liquid.views.affiliate_links_page.message_no_products' | translate }}
           {% endif %}
-        </div>
-      </div>
-
+        </section>
+      </main>
     </div>
   </div>
 </div>
-
 ```
 
 ## Style
 
-[_page_affiliate.scss]()
++ [_page_affiliate](https://www.github.com/thinkific/fundamentals/wiki/page_affiliate)

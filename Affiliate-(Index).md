@@ -8,27 +8,18 @@ The following is a list of snippet imports found in the template:
 ## Template Markup
 
 ```html
-{% comment %}
-  This is the Affiliate Index page.
-  This is where affiliate users can view general affiliate information.
-{% endcomment %}
-
 <div class="affiliate">
   <div class="container">
     <div class="row">
-
-      <div class="page__menu hidden-print">
+      <aside class="page__menu hidden-print">
         {% include 'affiliate_dashboard_menu' %}
-      </div>
-
-      <div class="page__content">
-        <h2>{{ 'liquid.views.affiliate_index_page.header_general_affiliate_information' | translate }}</h2>
-
+      </aside>
+      <main class="page__content" id="main-content" role="main">
+        <h1>{{ 'liquid.views.affiliate_index_page.header_general_affiliate_information' | translate }}</h1>
         {{ 'liquid.views.affiliate_index_page.msg_affiliate_comission_percent_of_sales_1' | translate }}
-        {{ page.affiliate_commission_percentage }}
+        <strong>{{ page.affiliate_commission_percentage }}</strong>
         {{ 'liquid.views.affiliate_index_page.msg_affiliate_comission_percent_of_sales_2' | translate }}
-      </div>
-
+      </main>
     </div>
   </div>
 </div>
@@ -36,4 +27,4 @@ The following is a list of snippet imports found in the template:
 
 ## Style
 
-[_page_affiliate.scss]()
++ [_page_affiliate](https://www.github.com/thinkific/fundamentals/wiki/page_affiliate)
