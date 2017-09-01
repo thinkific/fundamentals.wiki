@@ -1,9 +1,9 @@
 ## Description
 
-## Found On
-The following is a list of templates the snippet can be found on:
+## Snippets
+The following is a list of snippet imports found in the template:
 
-+ 
++ [](https://www.github.com/thinkific/fundamentals/wiki)
 
 ## Template Markup
 
